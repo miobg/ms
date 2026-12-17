@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win_x64-green.7z",
-            "hash": "8018636C250D8345413DC5125849530A"
+            "hash": "md5:8018636C250D8345413DC5125849530A"
         }
     },
     "persist": "portable",
