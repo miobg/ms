@@ -3,7 +3,9 @@
 
 | NAME                  | APP                                                          |
 | --------------------- | ------------------------------------------------------------ |
+| any-listen            | [Any Listen](https://github.com/any-listen/any-listen-desktop) |
 | contextmenumanager    | [ContextMenuManager](https://github.com/Jack251970/ContextMenuManager) |
 | goldendict-ng         | [GoldenDict-ng](https://github.com/xiaoyifang/goldendict-ng) |
+| lx-music-desktop      | [LX Music](https://github.com/lyswhut/lx-music-desktop)      |
 | misterdownloadmanager | [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) |
 | musicfree             | [MusicFree](https://github.com/maotoumao/MusicFreeDesktop)   |
