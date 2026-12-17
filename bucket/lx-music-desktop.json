@@ -1,0 +1,33 @@
+{
+    "version": "2.12.7",
+    "description": "A music application based on Electron + Vue",
+    "homepage": "https://github.com/lyswhut/lx-music-desktop",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win_x64-green.7z",
+            "hash": "f21c3a840b80433845995c4878d0966db2de6198b49229cc86f29f15c761b04b"
+        }
+    },
+    "pre_install": [
+        "if (!(Test-Path \"$persist_dir\\portable\")) { New-Item \"$persist_dir\\portable\" -ItemType Directory -Force | Out-Null }"
+    ],
+    "persist": "portable",
+    "bin": "lx-music-desktop.exe",
+    "shortcuts": [
+        [
+            "lx-music-desktop.exe",
+            "洛雪音乐"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/lyswhut/lx-music-desktop"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v$version/lx-music-desktop-v$version-win_x64-green.7z"
+            }
+        }
+    }
+}
