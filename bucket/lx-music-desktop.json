@@ -6,14 +6,10 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win_x64-green.7z",
-            "hash": "f21c3a840b80433845995c4878d0966db2de6198b49229cc86f29f15c761b04b"
+            "hash": "8018636C250D8345413DC5125849530A"
         }
     },
-    "pre_install": [
-        "if (!(Test-Path \"$persist_dir\\portable\")) { New-Item \"$persist_dir\\portable\" -ItemType Directory -Force | Out-Null }"
-    ],
     "persist": "portable",
-    "bin": "lx-music-desktop.exe",
     "shortcuts": [
         [
             "lx-music-desktop.exe",
@@ -26,7 +22,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v$version/lx-music-desktop-v$version-win_x64-green.7z"
+                "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v$version/lx-music-desktop-v$version-win_x64-green.7z",
+                "hash": {
+                    "url": "https://github.com/lyswhut/lx-music-desktop/releases",
+                    "regex": "$md5\\s+$basename"
+                }
             }
         }
     }
