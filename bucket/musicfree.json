@@ -20,6 +20,10 @@
         "regex": "MusicFree-(?<version>[\\d.]+)-win32-x64-portable\\.zip"
     },
     "autoupdate": {
-        "url": "https://github.com/maotoumao/MusicFreeDesktop/releases/download/v$version/MusicFree-$version-win32-x64-portable.zip"
+        "url": "https://github.com/maotoumao/MusicFreeDesktop/releases/download/v$version/MusicFree-$version-win32-x64-portable.zip",
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt",
+            "regex": "$sha256\\s+$basename"
+        }
     }
 }
